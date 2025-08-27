@@ -1,0 +1,71 @@
+﻿<Window x:Class="PointsBuy.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PointsBuy"
+        mc:Ignorable="d"
+        Title="PointsBuy" Height="450" Width="800">
+    <Grid Background="#FFD1D1D1">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="551*"/>
+            <ColumnDefinition Width="249*"/>
+        </Grid.ColumnDefinitions>
+        <TextBlock x:Name="Greetings" HorizontalAlignment="Left" Margin="110,18,0,0" TextWrapping="Wrap" Text="Greetings. This is a simple Points Buy application for D&amp;D 5e." VerticalAlignment="Top" FontSize="20" FontWeight="Bold" FontStyle="Italic" Grid.ColumnSpan="2"/>
+        <TextBlock x:Name="TxtAvailablePoints" HorizontalAlignment="Left" Margin="521,107,0,0" TextWrapping="Wrap" Text="Available Points" VerticalAlignment="Top" Height="29" Width="143" FontSize="20" Grid.ColumnSpan="2"/>
+        <TextBox x:Name="TxtBoxAvailablePoints" IsReadOnly="True" HorizontalAlignment="Left" Margin="15,141,0,0" TextWrapping="Wrap" Text="33" VerticalAlignment="Top" Width="52" Height="51" FontSize="36" RenderTransformOrigin="0.909,0.461" TextAlignment="Center" Grid.Column="1"/>
+        <TextBlock x:Name="TxtStrength" HorizontalAlignment="Left" Margin="60,116,0,0" TextWrapping="Wrap" Text="Strength" VerticalAlignment="Top" FontWeight="Bold" RenderTransformOrigin="1.315,-0.044" Height="28" Width="73" FontSize="16"/>
+        <TextBlock x:Name="TxtDexterity" HorizontalAlignment="Left" Margin="60,144,0,0" TextWrapping="Wrap" Text="Dexterity" VerticalAlignment="Top" FontWeight="Bold" RenderTransformOrigin="1.315,-0.044" Height="28" Width="73" FontSize="16"/>
+        <TextBlock x:Name="TxtConstitution" HorizontalAlignment="Left" Margin="60,172,0,0" TextWrapping="Wrap" Text="Constitution" VerticalAlignment="Top" FontWeight="Bold" RenderTransformOrigin="1.315,-0.044" Height="28" Width="97" FontSize="16"/>
+        <TextBlock x:Name="TxtIntelligence" HorizontalAlignment="Left" Margin="60,200,0,0" TextWrapping="Wrap" Text="Intelligence" VerticalAlignment="Top" FontWeight="Bold" RenderTransformOrigin="1.315,-0.044" Height="28" Width="97" FontSize="16"/>
+        <TextBlock x:Name="TxtWisdom" HorizontalAlignment="Left" Margin="60,228,0,0" TextWrapping="Wrap" Text="Wisdom" VerticalAlignment="Top" FontWeight="Bold" RenderTransformOrigin="1.315,-0.044" Height="28" Width="97" FontSize="16"/>
+        <TextBlock x:Name="TxtCharisma" HorizontalAlignment="Left" Margin="60,256,0,0" TextWrapping="Wrap" Text="Charisma" VerticalAlignment="Top" FontWeight="Bold" RenderTransformOrigin="1.315,-0.044" Height="28" Width="97" FontSize="16"/>
+        <TextBox x:Name="TxtBoxStr" IsReadOnly="True" HorizontalAlignment="Left" Margin="227,117,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center"/>
+        <TextBox x:Name="TxtBoxDex" IsReadOnly="True" HorizontalAlignment="Left" Margin="227,145,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center"/>
+        <TextBox x:Name="TxtBoxCon" IsReadOnly="True" HorizontalAlignment="Left" Margin="227,173,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center"/>
+        <TextBox x:Name="TxtBoxInt" IsReadOnly="True" HorizontalAlignment="Left" Margin="227,201,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center" RenderTransformOrigin="0.452,2.984"/>
+        <TextBox x:Name="TxtBoxWis" IsReadOnly="True" HorizontalAlignment="Left" Margin="227,229,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center"/>
+        <TextBox x:Name="TxtBoxCha" IsReadOnly="True" HorizontalAlignment="Left" Margin="227,257,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center"/>
+        <TextBox x:Name="TxtBoxComment" IsReadOnly="True" HorizontalAlignment="Left" Height="54" Margin="498,214,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="188" TextAlignment="Center" FontStyle="Italic" Background="#FF909090" FontSize="14" Grid.ColumnSpan="2"/>
+        <Button x:Name="ButtonStrUp" Content="+" HorizontalAlignment="Left" Margin="198,117,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonStrUp_Click"/>
+        <Button x:Name="ButtonDexUp" Content="+" HorizontalAlignment="Left" Margin="198,145,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonDexUp_Click"/>
+        <Button x:Name="ButtonConUp" Content="+" HorizontalAlignment="Left" Margin="198,173,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonConUp_Click"/>
+        <Button x:Name="ButtonIntUp" Content="+" HorizontalAlignment="Left" Margin="198,201,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonIntUp_Click"/>
+        <Button x:Name="ButtonWisUp" Content="+" HorizontalAlignment="Left" Margin="198,229,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonWisUp_Click"/>
+        <Button x:Name="ButtonChaUp" Content="+" HorizontalAlignment="Left" Margin="198,257,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonChaUp_Click"/>
+        <Button x:Name="ButtonStrDown" Content="-" HorizontalAlignment="Left" Margin="170,117,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonStrDown_Click"/>
+        <Button x:Name="ButtonConDown" Content="-" HorizontalAlignment="Left" Margin="170,173,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonConDown_Click"/>
+        <Button x:Name="ButtonDexDown_Copy" Content="-" HorizontalAlignment="Left" Margin="170,145,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonDexDown_Copy_Click"/>
+        <Button x:Name="ButtonIntDown" Content="-" HorizontalAlignment="Left" Margin="170,201,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonIntDown_Click"/>
+        <Button x:Name="ButtonWisDown" Content="-" HorizontalAlignment="Left" Margin="170,229,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonWisDown_Click"/>
+        <Button x:Name="ButtonChaDown" Content="-" HorizontalAlignment="Left" Margin="170,257,0,0" VerticalAlignment="Top" Height="23" Width="24" VerticalContentAlignment="Center" HorizontalContentAlignment="Center" Padding="1,1,1,1" FontWeight="Bold" Click="ButtonChaDown_Click"/>
+        <TextBlock x:Name="TxtStrMod" HorizontalAlignment="Left" Margin="358,123,0,0" TextWrapping="Wrap" Text="-1" VerticalAlignment="Top" Visibility="Hidden" FontWeight="Bold"/>
+        <TextBlock x:Name="TxtDexMod" HorizontalAlignment="Left" Margin="358,151,0,0" TextWrapping="Wrap" Text="-1" VerticalAlignment="Top" Visibility="Hidden" FontWeight="Bold"/>
+        <TextBlock x:Name="TxtConMod" HorizontalAlignment="Left" Margin="358,179,0,0" TextWrapping="Wrap" Text="-1" VerticalAlignment="Top" Visibility="Hidden" FontWeight="Bold"/>
+        <TextBlock x:Name="TxtIntMod" HorizontalAlignment="Left" Margin="358,206,0,0" TextWrapping="Wrap" Text="-1" VerticalAlignment="Top" Visibility="Hidden" FontWeight="Bold"/>
+        <TextBlock x:Name="TxtWisMod" HorizontalAlignment="Left" Margin="358,233,0,0" TextWrapping="Wrap" Text="-1" VerticalAlignment="Top" Visibility="Hidden" FontWeight="Bold"/>
+        <TextBlock x:Name="TxtChaMod" HorizontalAlignment="Left" Margin="358,262,0,0" TextWrapping="Wrap" Text="-1" VerticalAlignment="Top" Visibility="Hidden" FontWeight="Bold"/>
+        <Image x:Name="D_D" HorizontalAlignment="Left" Height="434" Margin="183,0,0,0" VerticalAlignment="Center" Width="470" Source="/dragon_ampersand.png" Panel.ZIndex="-1" Opacity="0.2" Grid.ColumnSpan="2"/>
+        <Button x:Name="ButtonRandomize" Content="Randomize" HorizontalAlignment="Left" Margin="358,330,0,0" VerticalAlignment="Top" Height="40" Width="84" FontWeight="Bold" FontSize="14" Click="ButtonRandomize_Click"/>
+        <Button x:Name="ButtonReset" Content="Reset" HorizontalAlignment="Left" Margin="384,375,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.081,-0.014" Click="ButtonReset_Click"/>
+        <TextBlock x:Name="TxtMisc" HorizontalAlignment="Center" Margin="0,94,0,0" TextWrapping="Wrap" Text="Adjustments" VerticalAlignment="Top" FontWeight="Bold" Visibility="Hidden"/>
+        <TextBlock x:Name="TxtTotal" HorizontalAlignment="Left" Margin="314,94,0,0" TextWrapping="Wrap" Text="Total" VerticalAlignment="Top" FontWeight="Bold" Visibility="Hidden"/>
+        <TextBlock x:Name="TxtMod" HorizontalAlignment="Left" Margin="351,94,0,0" TextWrapping="Wrap" Text="Mod" VerticalAlignment="Top" RenderTransformOrigin="-0.005,0.023" FontWeight="Bold" Visibility="Hidden"/>
+        <TextBlock x:Name="TxtInstructions"  Visibility="Hidden" HorizontalAlignment="Left" Margin="60,295,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="267"><Run Text="Insert racial, feat and other miscel"/><Run Language="en-ca" Text="l"/><Run Text="an"/><Run Text="e"/><Run Text="ous ability score adjustments in the Adjustments column."/></TextBlock>
+        <TextBox x:Name="TxtBoxStrTotal" IsReadOnly="True" HorizontalAlignment="Left" Margin="316,117,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="26" FontSize="16" TextAlignment="Center" Background="#FF8AFFFB" FontWeight="Bold" Visibility="Hidden"/>
+        <TextBox x:Name="TxtBoxDexTotal" IsReadOnly="True" HorizontalAlignment="Left" Margin="316,145,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="26" FontSize="16" TextAlignment="Center" Background="#FF8AFFFB" FontWeight="Bold" Visibility="Hidden"/>
+        <TextBox x:Name="TxtBoxConTotal" IsReadOnly="True" HorizontalAlignment="Left" Margin="316,173,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="26" FontSize="16" TextAlignment="Center" Background="#FF8AFFFB" FontWeight="Bold" Visibility="Hidden"/>
+        <TextBox x:Name="TxtBoxIntTotal" IsReadOnly="True" HorizontalAlignment="Left" Margin="316,201,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="26" FontSize="16" TextAlignment="Center" Background="#FF8AFFFB" FontWeight="Bold" Visibility="Hidden"/>
+        <TextBox x:Name="TxtBoxWisTotal" IsReadOnly="True" HorizontalAlignment="Left" Margin="316,229,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="26" FontSize="16" TextAlignment="Center" Background="#FF8AFFFB" FontWeight="Bold" Visibility="Hidden"/>
+        <TextBox x:Name="TxtBoxChaTotal" IsReadOnly="True" HorizontalAlignment="Left" Margin="316,257,0,0" TextWrapping="Wrap" Text="8" VerticalAlignment="Top" Width="26" FontSize="16" TextAlignment="Center" Background="#FF8AFFFB" FontWeight="Bold" Visibility="Hidden"/>
+        <TextBox x:Name="TxtBoxStrAd" HorizontalAlignment="Center" Margin="0,117,0,0" TextWrapping="Wrap" Text="0" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center" TextChanged="TxtBoxStrAd_TextChanged" Visibility="Hidden"/>
+        <TextBox x:Name="TxtBoxDexAd" HorizontalAlignment="Center" Margin="0,145,0,0" TextWrapping="Wrap" Text="0" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center" TextChanged="TxtBoxDexAd_TextChanged" Visibility="Hidden"/>
+        <TextBox x:Name="TxtBoxConAd" HorizontalAlignment="Center" Margin="0,173,0,0" TextWrapping="Wrap" Text="0" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center" TextChanged="TxtBoxConAd_TextChanged" Visibility="Hidden"/>
+        <TextBox x:Name="TxtBoxIntAd" HorizontalAlignment="Center" Margin="0,201,0,0" TextWrapping="Wrap" Text="0" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center" TextChanged="TxtBoxIntAd_TextChanged" Visibility="Hidden"/>
+        <TextBox x:Name="TxtBoxWisAd" HorizontalAlignment="Center" Margin="0,229,0,0" TextWrapping="Wrap" Text="0" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center" TextChanged="TxtBoxWisAd_TextChanged" Visibility="Hidden"/>
+        <TextBox x:Name="TxtBoxChaAd" HorizontalAlignment="Center" Margin="0,257,0,0" TextWrapping="Wrap" Text="0" VerticalAlignment="Top" Width="24" FontSize="16" TextAlignment="Center" TextChanged="TxtBoxChaAd_TextChanged" Visibility="Hidden"/>        
+        <RadioButton x:Name="RadioStandard" Content="Standard" HorizontalAlignment="Left" Margin="521,50,0,0" VerticalAlignment="Top" Checked="RadioStandard_Checked" IsChecked="True" Grid.ColumnSpan="2"/>
+        <RadioButton x:Name="RadioFrank" Content="Frank's Method" HorizontalAlignment="Left" Margin="521,70,0,0" VerticalAlignment="Top" IsChecked="True" Checked="RadioFrank_Checked" Grid.ColumnSpan="2"/>
+        <CheckBox x:Name="ChkBoxAdvanced" Content="Advanced Stats Visualiser" HorizontalAlignment="Left" Margin="60,70,0,0" VerticalAlignment="Top" Click="ChkBoxAdvanced_Clicked" IsChecked="False"/>
+    </Grid>
+</Window>
